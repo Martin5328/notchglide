@@ -4,7 +4,7 @@
 
 **¿La rueda del mouse sube cuando bajas por una página?** Si el scroll del ratón cambia de sentido por momentos, NotchGlide puede corregir esos saltos por software. El primer giro fija la dirección. Los siguientes mantienen ese sentido hasta que pasan **500 ms sin mover la rueda**.
 
-**Descarga para Windows x64** · En **Releases**, elige `NotchGlide-0.3.0-windows-x64.zip`. Extrae el ZIP y abre `NotchGlide.exe` con doble clic para probarlo durante esta sesión. Funciona sin instalar Rust, crear una cuenta ni añadir otro controlador. El ejecutable no tiene firma digital. [Cómo cerrarlo](#controles) · [Compilar desde el código](#compilación)
+**Descarga para Windows x64** · En [Releases](https://github.com/Martin5328/notchglide/releases/latest), elige `NotchGlide-0.3.0-windows-x64.zip`. Extrae el ZIP y abre `NotchGlide.exe` con doble clic para probarlo durante esta sesión. Funciona sin instalar Rust, crear una cuenta ni añadir otro controlador. El ejecutable no tiene firma digital. [Cómo cerrarlo](#controles) · [Compilar desde el código](#compilación)
 
 ![La rueda envía abajo, arriba, abajo, arriba y abajo. NotchGlide entrega cinco giros hacia abajo.](assets/cover-es.png)
 
