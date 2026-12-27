@@ -1,0 +1,19 @@
+# NotchGlide 0.3.0
+# Tras 500 ms sin girar, el proximo giro elige la direccion.
+timeout_ms=500
+# idle cuenta desde el ultimo giro. first cuenta desde el primero.
+mode=idle
+
+# Opciones de direccion. Con ambas en false manda siempre el primer giro.
+# Cambiar de direccion al recibir varios giros seguidos en contra.
+smart_reverse=false
+reverse_threshold=3
+# Rectificar desde el tercer giro si el segundo y el tercero contradicen al primero.
+first_guard=false
+
+# Ctrl+Alt+F10 para pausar y reanudar. Desactivado para evitar conflictos.
+hotkey=false
+# Renovar el filtro si deja de recibir actividad del raton.
+auto_recover=true
+# Escribir scroll.log solo para diagnostico.
+debug=false

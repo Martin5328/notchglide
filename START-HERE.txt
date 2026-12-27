@@ -1,0 +1,32 @@
+NotchGlide 0.3.0  /  Windows x64
+English  ·  Español
+
+TRY IT
+Extract the ZIP. Quit other wheel filters first. Double-click NotchGlide.exe.
+There is no window. Scroll down a long page, pause for half a second, then scroll up.
+Only --install adds it to your account's sign-in programs.
+
+Open PowerShell in this extracted folder to use any one of these commands.
+
+.\NotchGlide.exe --toggle       Pause or resume
+.\NotchGlide.exe --quit         Stop until you start it again or sign in if installed
+.\NotchGlide.exe --install      Install for this account and run now
+.\NotchGlide.exe --stats        Write stats.txt in %LOCALAPPDATA%\NotchGlide (installed)
+.\NotchGlide.exe --uninstall    Remove the installed app, sign-in entry and settings
+
+The file is unsigned. For settings, limitations and privacy see README.md.
+
+PRUÉBALO
+Extrae el ZIP. Cierra los otros filtros de rueda. Haz doble clic en NotchGlide.exe.
+No se abre ninguna ventana. Baja por una página, espera medio segundo y sube.
+Solo --install lo añade al inicio de tu cuenta.
+
+Abre PowerShell en esta carpeta y elige el comando que necesites.
+
+.\NotchGlide.exe --toggle       Pausar o reanudar
+.\NotchGlide.exe --quit         Cerrar sin desinstalar
+.\NotchGlide.exe --install      Instalar para tu cuenta e iniciar ahora
+.\NotchGlide.exe --stats        Guardar stats.txt en %LOCALAPPDATA%\NotchGlide (instalado)
+.\NotchGlide.exe --uninstall    Quitar la instalación, el inicio automático y los ajustes
+
+El archivo no tiene firma digital. Consulta README.es.md para ajustar el filtro.
