@@ -1,0 +1,10 @@
+/target/
+/backup-*/
+/config.txt
+*.exe
+*.pdb
+*.log
+*.zip
+stats.txt
+.vscode/
+.idea/
