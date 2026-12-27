@@ -4,7 +4,7 @@
 
 **Scrolling down, but the page jumps up for a tick?** NotchGlide is a small Windows utility for mouse wheel bounce, also called scroll wheel jitter or random reverse scrolling. It uses the first tick to set the direction and corrects wrong-way ticks until you stop scrolling for **500 ms**.
 
-**Download for Windows x64** · In **Releases**, choose `NotchGlide-0.3.0-windows-x64.zip`. Extract it and double-click `NotchGlide.exe` to try it for this session. No Rust installation, account or extra mouse driver is needed. The executable is unsigned. [How to stop it](#controls) · [Build from source](#build)
+**Download for Windows x64** · In [Releases](https://github.com/Martin5328/notchglide/releases/latest), choose `NotchGlide-0.3.0-windows-x64.zip`. Extract it and double-click `NotchGlide.exe` to try it for this session. No Rust installation, account or extra mouse driver is needed. The executable is unsigned. [How to stop it](#controls) · [Build from source](#build)
 
 ![A mouse sends down, up, down, up, down. NotchGlide outputs five downward ticks.](assets/cover.png)
 
